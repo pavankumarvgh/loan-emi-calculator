@@ -44,8 +44,7 @@ EMI = Principal / Number of months
 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/loan-emi-calculator.git
-```
+https://github.com/pavankumarvgh/loan-emi-calculator```
 
 2. Navigate to the project folder
 
